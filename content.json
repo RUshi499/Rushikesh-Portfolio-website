@@ -1,0 +1,686 @@
+{
+  "hero": {
+    "status": "Open to GenAI / Automation roles",
+    "location": "Pune, India · 5+ years",
+    "firstName": "Rushikesh",
+    "lastName": "Tanpure",
+    "pitch": "I build **AI assistants, automation tools and apps** that turn slow, manual work into one click. Before that I spent years in **studio media pipelines** and **motion design**, and it shows in how the tools look and feel.",
+    "portrait": "assets/img/rushikesh.webp"
+  },
+  "doors": {
+    "heading": "Pick your door",
+    "note": "Hiring for automation, media operations or motion? Jump straight there.",
+    "automation": {
+      "title": "Automation & AI tools",
+      "text": "Six working apps you can open right here: AI assistant, ops dashboard, delivery toolkit and more."
+    },
+    "media": {
+      "title": "Media operations",
+      "text": "5+ years of OTT delivery for global studios, from ingest and QC to the final package."
+    },
+    "motion": {
+      "title": "Motion graphics",
+      "text": "Brand films, product reveals and explainers. Where it all started."
+    }
+  },
+  "automation": {
+    "title": "Click an app. It opens.",
+    "lead": "Each app runs in the window below, with its product film and real screens. MediaForge, TeamOps and Vaiu open on their film first; switch to Screens to look around."
+  },
+  "apps": [
+    {
+      "id": "forge",
+      "name": "MediaForge",
+      "tagline": "Every delivery step, one forge",
+      "film": "assets/video/film-mediaforge.mp4",
+      "filmPoster": "assets/video/film-mediaforge.webp",
+      "filmLength": "1:00",
+      "status": "In active development",
+      "statusKind": "dev",
+      "team": "Team of two",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Co-designer and developer"
+        },
+        {
+          "label": "Platform",
+          "value": "Windows desktop, fully offline"
+        }
+      ],
+      "problem": "A delivery job meant jumping between apps and watch folders: rename here, detect audio there, then checksums, spreadsheets and manifests somewhere else. Every switch costs time and invites mistakes.",
+      "features": [
+        "Quick tools for one job each: rename, detect audio and language, transcode, trim black and stamp a logo, convert captions",
+        "Node-based workflows: experts wire the steps once, anyone drops files and presses Run",
+        "Safe by default: renames preview, check collisions and undo",
+        "Shares a workflow as one file, no server needed"
+      ],
+      "stack": [
+        "Python",
+        "PySide6",
+        "FFmpeg",
+        "FFprobe",
+        "NumPy",
+        "Local AI"
+      ],
+      "screens": [
+        {
+          "image": "assets/img/mf-home.webp",
+          "caption": "Home: quick tools and saved workflows"
+        },
+        {
+          "image": "assets/img/mf-workflow.webp",
+          "caption": "A delivery workflow as a node graph"
+        },
+        {
+          "image": "assets/img/mf-rename.webp",
+          "caption": "Rename files by ordered rules, with preview"
+        },
+        {
+          "image": "assets/img/mf-trim.webp",
+          "caption": "Trim black and stamp a logo, on a timeline"
+        },
+        {
+          "image": "assets/img/mf-transcode.webp",
+          "caption": "Video transcode presets"
+        },
+        {
+          "image": "assets/img/mf-captions.webp",
+          "caption": "Timed-text caption conversion"
+        },
+        {
+          "image": "assets/img/mf-audio.webp",
+          "caption": "Detect audio layout and spoken language"
+        },
+        {
+          "image": "assets/img/mf-credits.webp",
+          "caption": "Credits: designed and developed by Rushikesh Tanpure"
+        }
+      ],
+      "darkScreens": false,
+      "phoneDemo": false,
+      "tryIt": false
+    },
+    {
+      "id": "team",
+      "name": "TeamOps",
+      "tagline": "One place for work, people and reports",
+      "film": "assets/video/film-teamops.mp4",
+      "filmPoster": "assets/video/film-teamops.webp",
+      "filmLength": "1:16",
+      "status": "Internal tool",
+      "statusKind": "live",
+      "team": "~100 people, 9 teams",
+      "facts": [
+        {
+          "label": "Users",
+          "value": "Team Leads and Managers"
+        },
+        {
+          "label": "Built at",
+          "value": "Amdocs, for the department"
+        }
+      ],
+      "problem": "Productivity, attendance and handling-time targets lived in a 28-tab spreadsheet. Numbers never added up, and every status update was a manual chore.",
+      "features": [
+        "Live dashboard of productivity per member, with what needs attention",
+        "Attendance calendar for the whole team",
+        "Daily, weekly, monthly and yearly reports, emailed to any stakeholder in one click",
+        "AHT change requests with an approval trail and notifications",
+        "Role-based access: Member, Lead, Manager, Admin"
+      ],
+      "stack": [],
+      "screens": [
+        {
+          "image": "assets/img/to-dash.webp",
+          "caption": "Dashboard (sample data)"
+        },
+        {
+          "image": "assets/img/to-att.webp",
+          "caption": "Attendance calendar"
+        },
+        {
+          "image": "assets/img/to-reports.webp",
+          "caption": "Reports by month"
+        },
+        {
+          "image": "assets/img/to-aht.webp",
+          "caption": "AHT master and change requests"
+        },
+        {
+          "image": "assets/img/to-notif.webp",
+          "caption": "Notifications panel"
+        }
+      ],
+      "darkScreens": false,
+      "phoneDemo": false,
+      "tryIt": false
+    },
+    {
+      "id": "vaiu",
+      "name": "Vaiu",
+      "tagline": "AI assistant for team procedures",
+      "film": "assets/video/film-vaiu.mp4",
+      "filmPoster": "assets/video/film-vaiu.webp",
+      "filmLength": "1:36",
+      "status": "Working internal tool",
+      "statusKind": "live",
+      "team": "Team project",
+      "facts": [
+        {
+          "label": "My role",
+          "value": "Lead developer: frontend, backend and QA"
+        },
+        {
+          "label": "Built at",
+          "value": "Amdocs, internal"
+        }
+      ],
+      "problem": "Procedures were spread across dozens of SOP documents. Finding one step meant opening files, scrolling, or interrupting a colleague, every single day.",
+      "features": [
+        "Grounded answers with the SOP name, screenshots and the source document",
+        "Guided mode turns an answer into a live checklist",
+        "One source, every format: quizzes, PPT decks and narrated training videos",
+        "Insights dashboard and an SOP admin panel",
+        "Runs on local models: content never goes to public AI services"
+      ],
+      "stack": [
+        "Python",
+        "React",
+        "TypeScript",
+        "RAG",
+        "Ollama",
+        "Qwen",
+        "TTS"
+      ],
+      "screens": [
+        {
+          "image": "assets/img/va-home.webp",
+          "caption": "Welcome screen"
+        },
+        {
+          "image": "assets/img/va-answer.webp",
+          "caption": "A grounded answer with sources"
+        },
+        {
+          "image": "assets/img/va-checklist.webp",
+          "caption": "Guided checklist mode"
+        },
+        {
+          "image": "assets/img/va-studio.webp",
+          "caption": "Studio: decks, videos and quizzes"
+        },
+        {
+          "image": "assets/img/va-quiz.webp",
+          "caption": "Quiz generated from an SOP"
+        },
+        {
+          "image": "assets/img/va-insights.webp",
+          "caption": "Insights dashboard"
+        },
+        {
+          "image": "assets/img/va-admin.webp",
+          "caption": "SOP admin"
+        },
+        {
+          "image": "assets/img/va-live.webp",
+          "caption": "Live view of each request"
+        },
+        {
+          "image": "assets/img/va-credits.webp",
+          "caption": "Credits: asking Vaiu who created it"
+        }
+      ],
+      "darkScreens": false,
+      "phoneDemo": false,
+      "tryIt": false
+    },
+    {
+      "id": "sync",
+      "name": "Syncliv",
+      "tagline": "The operating system for PG businesses",
+      "film": "",
+      "filmPoster": "",
+      "filmLength": "",
+      "status": "Working mobile app",
+      "statusKind": "live",
+      "team": "Solo project",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Concept, design and full-stack build"
+        },
+        {
+          "label": "Type",
+          "value": "Personal project, mobile"
+        }
+      ],
+      "problem": "Paying-guest businesses run on notebooks and chats: who sits in which bed, whose rent is due, which rooms are free.",
+      "features": [
+        "Occupancy at a glance, bed by bed",
+        "Tenants, rooms and rent in one app",
+        "Mark rent paid and watch collection update"
+      ],
+      "stack": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Supabase"
+      ],
+      "screens": [],
+      "darkScreens": false,
+      "phoneDemo": true,
+      "tryIt": false
+    },
+    {
+      "id": "read",
+      "name": "Readefine",
+      "tagline": "Read. Define. Assign.",
+      "film": "",
+      "filmPoster": "",
+      "filmLength": "",
+      "status": "Working prototype",
+      "statusKind": "dev",
+      "team": "Team of three",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Application developer"
+        },
+        {
+          "label": "Platform",
+          "value": "C# / .NET 8 WinForms, offline"
+        }
+      ],
+      "problem": "For every MOV file an operator opened QuickTime, deleted the timecode track, labelled each mono track, saved, and moved on. Over and over.",
+      "features": [
+        "Drop many MOV / ProRes files at once, even with different channel counts",
+        "Reads each file and picks the right preset: Stereo, 5.1 or 5.1 + LtRt",
+        "Labels tracks, keeps them mono, optional timecode removal",
+        "Tested on generated sample files so far; production trials next"
+      ],
+      "stack": [
+        "C#",
+        ".NET 8",
+        "WinForms",
+        "FFmpeg"
+      ],
+      "screens": [
+        {
+          "image": "assets/img/rd-main.webp",
+          "caption": "Batch list with presets picked per file"
+        },
+        {
+          "image": "assets/img/rd-qc.webp",
+          "caption": "QC proxy work-order paths"
+        },
+        {
+          "image": "assets/img/rd-credits.webp",
+          "caption": "Development credits"
+        }
+      ],
+      "darkScreens": true,
+      "phoneDemo": false,
+      "tryIt": false
+    },
+    {
+      "id": "lens",
+      "name": "BatchLens",
+      "tagline": "Batch ID extractor",
+      "film": "",
+      "filmPoster": "",
+      "filmLength": "",
+      "status": "Complete and in use",
+      "statusKind": "live",
+      "team": "Solo",
+      "facts": [
+        {
+          "label": "Role",
+          "value": "Design and development"
+        },
+        {
+          "label": "Platform",
+          "value": "One HTML file, no install"
+        }
+      ],
+      "problem": "Operators pull asset IDs and episode numbers out of long pasted logs. Doing it by eye is slow and easy to get wrong.",
+      "features": [
+        "Splits ASP, HFD and Log Media IDs into panels, with counts",
+        "Three copy formats: per line, OR-joined, space-separated",
+        "Finds episode numbers across naming styles and spots missing ones",
+        "Teach a pattern: correct one filename and it re-scans everything"
+      ],
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Zero dependencies"
+      ],
+      "screens": [
+        {
+          "image": "assets/img/bl-main.webp",
+          "caption": "Extracted IDs and episode numbers"
+        }
+      ],
+      "darkScreens": true,
+      "phoneDemo": false,
+      "tryIt": true
+    }
+  ],
+  "media": {
+    "title": "Inside the studio pipeline.",
+    "lead": "Frame-accurate, secure, on-time deliveries for OTT platforms. Every tool I build started as a step in this pipeline that someone did by hand.",
+    "studios": [
+      "Disney",
+      "HBO Max",
+      "Warner Bros.",
+      "MGM",
+      "Viacom",
+      "Gravitas"
+    ],
+    "pipelineTitle": "A delivery, step by step",
+    "pipelineNote": "Tap a tool under any step to open it in the app window above.",
+    "pipeline": [
+      {
+        "title": "Ingest and IDs",
+        "text": "Pull asset IDs and episode numbers out of system logs, and spot missing episodes.",
+        "tools": [
+          {
+            "app": "lens",
+            "open": "try",
+            "screen": 0
+          }
+        ]
+      },
+      {
+        "title": "Rename and organise",
+        "text": "Bring every file to the delivery naming spec, with a preview before anything changes.",
+        "tools": [
+          {
+            "app": "forge",
+            "open": "screens",
+            "screen": 2
+          }
+        ]
+      },
+      {
+        "title": "Audio layout",
+        "text": "Read channel layouts and spoken language, then label every track correctly.",
+        "tools": [
+          {
+            "app": "read",
+            "open": "screens",
+            "screen": 0
+          },
+          {
+            "app": "forge",
+            "open": "screens",
+            "screen": 6
+          }
+        ]
+      },
+      {
+        "title": "Transcode and trim",
+        "text": "Encode to the platform spec, trim black, stamp the logo.",
+        "tools": [
+          {
+            "app": "forge",
+            "open": "screens",
+            "screen": 3
+          }
+        ]
+      },
+      {
+        "title": "Captions",
+        "text": "Convert timed-text caption formats between platforms.",
+        "tools": [
+          {
+            "app": "forge",
+            "open": "screens",
+            "screen": 5
+          }
+        ]
+      },
+      {
+        "title": "Know the SOP",
+        "text": "Every step has a procedure. New joiners ask, and get the answer from the source.",
+        "tools": [
+          {
+            "app": "vaiu",
+            "open": "film",
+            "screen": 0
+          }
+        ]
+      }
+    ],
+    "jobs": [
+      {
+        "when": "Apr 2024 – now",
+        "title": "Digital Media Tech",
+        "at": "Amdocs (Vubiquity) · Pune",
+        "points": [
+          "OTT-ready deliverables for MGM, HBO Max, Warner Bros., Viacom and Gravitas",
+          "Frame-accurate, secure, on-time delivery under tight deadlines",
+          "Designed SOPs and optimised video pipelines",
+          "Built internal tools: Vaiu, MediaForge, Readefine and TeamOps"
+        ]
+      },
+      {
+        "when": "Nov 2021 – Jan 2024",
+        "title": "Digital Production Tech",
+        "at": "Deluxe Entertainment Services · Bangalore",
+        "points": [
+          "High-quality video for Disney, Warner Bros. and MGM",
+          "Motion graphics elements to lift client videos",
+          "Audio-video transcoding for playback across platforms",
+          "Managed projects end to end, on deadline"
+        ]
+      },
+      {
+        "when": "Jun 2021 – Nov 2021",
+        "title": "Motion Graphics Artist",
+        "at": "3km India · Pune",
+        "points": [
+          "Motion graphics that tell brand stories",
+          "Reusable templates shared across clients and projects",
+          "Visuals for Instagram, YouTube and OTT platforms"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "value": "5+",
+        "unit": "years",
+        "label": "experience across media, motion and automation"
+      },
+      {
+        "value": "6",
+        "unit": "studios",
+        "label": "global studios delivered for"
+      },
+      {
+        "value": "6",
+        "unit": "apps",
+        "label": "tools and apps built"
+      },
+      {
+        "value": "3",
+        "unit": "companies",
+        "label": "3km India, Deluxe, Amdocs"
+      }
+    ]
+  },
+  "motion": {
+    "title": "Before code, there was motion.",
+    "lead": "A BSc in Animation, then brand films, product reveals and explainers for agencies and clients. It's why my tools care about timing, flow and feel.",
+    "clips": [
+      {
+        "title": "ROG Reveal",
+        "kind": "Product reveal",
+        "length": "0:27",
+        "video": "assets/video/mo-rog.mp4",
+        "poster": "assets/video/mo-rog.webp",
+        "youtube": ""
+      },
+      {
+        "title": "Meta Quest 3, recreated",
+        "kind": "Product film recreation",
+        "length": "0:35",
+        "video": "assets/video/mo-metaquest3.mp4",
+        "poster": "assets/video/mo-metaquest3.webp",
+        "youtube": ""
+      },
+      {
+        "title": "IBC",
+        "kind": "Event film",
+        "length": "1:20",
+        "video": "assets/video/mo-ibc.mp4",
+        "poster": "assets/video/mo-ibc.webp",
+        "youtube": ""
+      },
+      {
+        "title": "Vereigen Media guideline",
+        "kind": "Short explainer",
+        "length": "1:15",
+        "video": "assets/video/mo-vereigen.mp4",
+        "poster": "assets/video/mo-vereigen.webp",
+        "youtube": ""
+      },
+      {
+        "title": "How to access Premium content",
+        "kind": "Product explainer",
+        "length": "1:48",
+        "video": "assets/video/mo-premium.mp4",
+        "poster": "assets/video/mo-premium.webp",
+        "youtube": ""
+      },
+      {
+        "title": "Upsend",
+        "kind": "Motion graphics ad · YouTube",
+        "length": "",
+        "video": "",
+        "poster": "assets/img/yt-upsend.webp",
+        "youtube": "https://youtu.be/uWEMKoJeXaI"
+      },
+      {
+        "title": "Big Bank",
+        "kind": "Motion graphics · YouTube",
+        "length": "",
+        "video": "",
+        "poster": "assets/img/yt-bigbank.webp",
+        "youtube": "https://youtu.be/r_ptGyfVVMM"
+      }
+    ]
+  },
+  "toolkit": {
+    "title": "What I work with.",
+    "lead": "Code and AI on one side, creative tools on the other, and operations know-how holding them together.",
+    "groups": [
+      {
+        "name": "AI and automation",
+        "color": "#4f3fe0",
+        "items": [
+          "Generative AI",
+          "RAG pipelines",
+          "Local LLMs (Ollama)",
+          "Prompt engineering",
+          "AI chatbots",
+          "Embeddings",
+          "n8n",
+          "Text-to-speech",
+          "AI-assisted development"
+        ]
+      },
+      {
+        "name": "Development",
+        "color": "#139a7c",
+        "items": [
+          "Python",
+          "PySide6 / Qt",
+          "C# / .NET 8",
+          "React",
+          "TypeScript",
+          "React Native (Expo)",
+          "Node.js",
+          "Express",
+          "PostgreSQL",
+          "Supabase",
+          "HTML / CSS / JS",
+          "NumPy"
+        ]
+      },
+      {
+        "name": "Media and operations",
+        "color": "#ff6a2b",
+        "items": [
+          "OTT delivery",
+          "FFmpeg / FFprobe",
+          "Transcoding",
+          "Channel mapping",
+          "Delivery manifests",
+          "Quality control",
+          "SOP design",
+          "Project management"
+        ]
+      },
+      {
+        "name": "Creative",
+        "color": "#ff4f8b",
+        "items": [
+          "After Effects",
+          "Premiere Pro",
+          "Photoshop",
+          "Illustrator",
+          "Blender",
+          "Figma (basics)",
+          "Motion graphics",
+          "UI motion and theming"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "title": "BSc in Animation",
+        "detail": "Modern College, Pune · 2017 – 2020"
+      },
+      {
+        "title": "Compositing and Editing",
+        "detail": "MAAC Institute · 2019 – 2021"
+      }
+    ],
+    "certifications": [
+      "Gen AI Foundation",
+      "Intro to AI: A Beginner's Guide to Artificial Intelligence",
+      "Prompt Engineering"
+    ],
+    "languages": [
+      {
+        "title": "English",
+        "detail": "professional"
+      },
+      {
+        "title": "Hindi",
+        "detail": "professional"
+      },
+      {
+        "title": "Marathi",
+        "detail": "native"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Got something slow and manual?",
+    "titleEnd": "Let's talk.",
+    "sub": "Open to GenAI / Automation Engineer roles · Pune, India",
+    "email": "rushitanpure1234@gmail.com",
+    "phone": "+917498047397",
+    "phoneDisplay": "+91 74980 47397",
+    "linkedin": "https://www.linkedin.com/in/rushikesh-tanpure-21360b212/",
+    "wix": "https://rushitanpure123.wixsite.com/rushikesh-portfolio",
+    "youtube": "https://www.youtube.com/channel/UCseRf4Rup0kBolujBw0qyMA",
+    "copyright": "© 2026 Rushikesh Tanpure"
+  }
+}

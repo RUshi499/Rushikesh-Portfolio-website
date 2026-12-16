@@ -1,0 +1,210 @@
+# Pages CMS configuration (https://pagescms.org)
+# Sign in at https://app.pagescms.org with GitHub, open this repository,
+# and every field below appears as an editable form. Saving commits to GitHub,
+# and GitHub Pages republishes the site in about a minute.
+
+media:
+  input: assets
+  output: assets
+
+content:
+  - name: site
+    label: Website content
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: hero
+        label: Top of the page
+        type: object
+        fields:
+          - { name: status, label: Status chip, type: string }
+          - { name: location, label: Location chip, type: string }
+          - { name: firstName, label: First name, type: string }
+          - { name: lastName, label: Last name, type: string }
+          - { name: pitch, label: "Intro (wrap words in **double stars** to make them bold)", type: text }
+          - { name: portrait, label: Portrait illustration, type: image }
+
+      - name: doors
+        label: The three doors
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: note, label: Note, type: string }
+          - name: automation
+            label: Automation door
+            type: object
+            fields:
+              - { name: title, type: string }
+              - { name: text, type: text }
+          - name: media
+            label: Media door
+            type: object
+            fields:
+              - { name: title, type: string }
+              - { name: text, type: text }
+          - name: motion
+            label: Motion door
+            type: object
+            fields:
+              - { name: title, type: string }
+              - { name: text, type: text }
+
+      - name: automation
+        label: Automation section heading
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: lead, type: text }
+
+      - name: apps
+        label: Apps (shown in the monitor, in this order)
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Icon
+            type: select
+            options:
+              values: [forge, team, vaiu, sync, read, lens, other]
+          - { name: name, label: App name, type: string }
+          - { name: tagline, label: Tagline, type: string }
+          - { name: film, label: Product film (MP4), type: file }
+          - { name: filmPoster, label: Film poster image, type: image }
+          - { name: filmLength, label: "Film length, e.g. 1:00", type: string }
+          - { name: status, label: Status, type: string }
+          - name: statusKind
+            label: Status colour
+            type: select
+            options:
+              values: [live, dev]
+          - { name: team, label: Team badge, type: string }
+          - name: facts
+            label: Facts (Role, Platform...)
+            type: object
+            list: true
+            fields:
+              - { name: label, type: string }
+              - { name: value, type: string }
+          - { name: problem, label: The problem, type: text }
+          - { name: features, label: What it does, type: string, list: true }
+          - { name: stack, label: Tech stack, type: string, list: true }
+          - name: screens
+            label: Screenshots
+            type: object
+            list: true
+            fields:
+              - { name: image, type: image }
+              - { name: caption, type: string }
+          - { name: darkScreens, label: Dark background behind screenshots, type: boolean }
+          - { name: phoneDemo, label: Show the Syncliv phone demo, type: boolean }
+          - { name: tryIt, label: Show the BatchLens try-it demo, type: boolean }
+
+      - name: media
+        label: Media operations section
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: lead, type: text }
+          - { name: studios, label: Studios, type: string, list: true }
+          - { name: pipelineTitle, type: string }
+          - { name: pipelineNote, type: string }
+          - name: pipeline
+            label: Pipeline steps
+            type: object
+            list: true
+            fields:
+              - { name: title, type: string }
+              - { name: text, type: text }
+              - name: tools
+                label: Tool buttons
+                type: object
+                list: true
+                fields:
+                  - name: app
+                    type: select
+                    options:
+                      values: [forge, team, vaiu, sync, read, lens]
+                  - name: open
+                    label: Open on
+                    type: select
+                    options:
+                      values: [film, screens, try, phone]
+                  - { name: screen, label: "Screenshot number (0 = first)", type: number }
+          - name: jobs
+            label: Jobs
+            type: object
+            list: true
+            fields:
+              - { name: when, type: string }
+              - { name: title, type: string }
+              - { name: at, label: Company and city, type: string }
+              - { name: points, type: string, list: true }
+          - name: facts
+            label: Big numbers
+            type: object
+            list: true
+            fields:
+              - { name: value, type: string }
+              - { name: unit, type: string }
+              - { name: label, type: string }
+
+      - name: motion
+        label: Motion graphics section
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: lead, type: text }
+          - name: clips
+            label: Videos
+            type: object
+            list: true
+            fields:
+              - { name: title, type: string }
+              - { name: kind, label: Type of video, type: string }
+              - { name: length, label: "Length, e.g. 0:27", type: string }
+              - { name: video, label: Video file (MP4) - leave empty for YouTube, type: file }
+              - { name: poster, label: Thumbnail, type: image }
+              - { name: youtube, label: YouTube link (optional), type: string }
+
+      - name: toolkit
+        label: Toolkit section
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: lead, type: text }
+          - name: groups
+            type: object
+            list: true
+            fields:
+              - { name: name, type: string }
+              - { name: color, label: "Colour (hex, e.g. #4f3fe0)", type: string }
+              - { name: items, type: string, list: true }
+          - name: education
+            type: object
+            list: true
+            fields:
+              - { name: title, type: string }
+              - { name: detail, type: string }
+          - { name: certifications, type: string, list: true }
+          - name: languages
+            type: object
+            list: true
+            fields:
+              - { name: title, type: string }
+              - { name: detail, type: string }
+
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: titleEnd, label: Second line, type: string }
+          - { name: sub, type: string }
+          - { name: email, type: string }
+          - { name: phone, label: "Phone for links (+91...)", type: string }
+          - { name: phoneDisplay, label: Phone as shown, type: string }
+          - { name: linkedin, type: string }
+          - { name: wix, type: string }
+          - { name: youtube, type: string }
+          - { name: copyright, type: string }
