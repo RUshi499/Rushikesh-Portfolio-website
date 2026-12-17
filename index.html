@@ -59,7 +59,8 @@ p{margin:0}
 @media(max-width:760px){
   .switch{top:auto;bottom:12px;left:12px;right:12px;transform:none;justify-content:space-between}
   .switch .me,.switch .sep,.switch .xtra{display:none}
-  .switch a{padding:0 6px;gap:5px;font-size:12.5px;flex:1 1 auto;justify-content:center}
+  .switch a{padding:0 4px;gap:5px;font-size:12.5px;flex:1 1 0;min-width:0;justify-content:center}
+  .switch a.on i{display:none}
 }
 
 /* ===== Hero ===== */
@@ -849,6 +850,22 @@ function start(C) {
   }, { rootMargin: '-45% 0px -50% 0px' });
   ['top', 'automation', 'media', 'motion', 'toolkit', 'contact'].forEach(id => secObs.observe(document.getElementById(id)));
   addEventListener('resize', () => movePill(links.find(l => l.classList.contains('on'))));
+  /* land each section on its content, not on the band padding */
+  $$('a[href^="#"]', sw).forEach(a => a.addEventListener('click', e => {
+    const id = a.getAttribute('href').slice(1), sec = document.getElementById(id);
+    if (!sec) return;
+    e.preventDefault();
+    const mobile = matchMedia('(max-width:760px)').matches;
+    const navH = sw.offsetHeight + 24, topGap = mobile ? 16 : 84;
+    let y;
+    if (id === 'automation') {
+      const r = $('#bezel').getBoundingClientRect(), avail = innerHeight - topGap - (mobile ? navH : 0);
+      y = scrollY + r.top - topGap - Math.max(0, (avail - r.height) / 2);
+    } else if (id === 'top') { y = 0; }
+    else { const t = sec.querySelector('.wrap') || sec; y = scrollY + t.getBoundingClientRect().top - topGap; }
+    scrollTo({ top: Math.max(0, y), behavior: reduce ? 'auto' : 'smooth' });
+    history.replaceState(null, '', '#' + id);
+  }));
 
   /* ---------- Reveal ---------- */
   if (!reduce) {
